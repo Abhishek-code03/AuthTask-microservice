@@ -1,0 +1,24 @@
+{
+  "name": "chapter4",
+  "version": "1.0.0",
+  "description": "A dockerized Full Stack todo appllication that uses a NodeJS backend, a PostgresSQL Database, a prisma ORM and JWT Authentication ",
+  "main": "index.js",
+  "scripts": {
+  "dev": "node --watch --env-file=.env --experimental-strip-types --experimental-sqlite ./src/server.js",
+  "start": "node ./src/server.js",
+  "build": "npm install && npx prisma generate && npx prisma db push",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.21.0",
+    "prisma": "^6.19.3"
+  }
+}
